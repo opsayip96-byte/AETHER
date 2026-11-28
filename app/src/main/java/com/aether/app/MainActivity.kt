@@ -90,7 +90,8 @@ private fun AetherApp(context: Context, db: AetherDatabase) {
         Surface(Modifier.fillMaxSize(), color = Void) {
             Column(Modifier.fillMaxSize()) {
                 Header()
-                when (page) {
+                Box(Modifier.weight(1f).fillMaxWidth()) {
+                    when (page) {
                     "CORE" -> Dashboard(missions, notes,
                         onMissions = { page = "MISSIONS" },
                         onVault = { page = "VAULT" },
@@ -124,7 +125,8 @@ private fun AetherApp(context: Context, db: AetherDatabase) {
                             }
                         })
                 }
-                Spacer(Modifier.weight(1f))
+                    }
+                }
                 BottomNav(page) { page = it }
             }
         }
