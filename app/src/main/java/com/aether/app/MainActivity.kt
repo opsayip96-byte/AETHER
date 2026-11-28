@@ -124,7 +124,6 @@ private fun AetherApp(context: Context, db: AetherDatabase) {
                                 }
                             }
                         })
-                }
                     }
                 }
                 BottomNav(page) { page = it }
